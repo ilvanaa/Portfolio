@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ilvana Skenderovic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- PROGRESS SCROLL INDICATOR -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+    
+    <!-- NAVIGACIJA -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <span class="logo-text">Ilvana</span>
+            </div>
+            
+            <!-- Desktop navigacija -->
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Početna</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> O meni</a></li>
+                <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i> Vještine</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fas fa-briefcase"></i> Projekti</a></li>
+                <li><a href="#blog" class="nav-link"><i class="fas fa-newspaper"></i> Blog</a></li>
+                <li><a href="#gallery" class="nav-link"><i class="fas fa-images"></i> Galerija</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Kontakt</a></li>
+            </ul>
+            
+            <!-- DARK MODE TOGGLE -->
+            <div class="theme-switcher">
+                <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+                <label for="theme-toggle" class="theme-label">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                    <span class="theme-ball"></span>
+                </label>
+            </div>
+            
+            <!-- Hamburger checkbox za mobile -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle mobile menu">
+            <label for="menu-toggle" class="hamburger" title="Open/Close menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="sr-only">Menu</span>
+            </label>
+            
+            <!-- Mobile meni -->
+            <div class="mobile-menu">
+                <ul class="mobile-nav-menu">
+                    <li><a href="#home" class="mobile-nav-link"><i class="fas fa-home"></i> Početna</a></li>
+                    <li><a href="#about" class="mobile-nav-link"><i class="fas fa-user"></i> O meni</a></li>
+                    <li><a href="#skills" class="mobile-nav-link"><i class="fas fa-code"></i> Vještine</a></li>
+                    <li><a href="#projects" class="mobile-nav-link"><i class="fas fa-briefcase"></i> Projekti</a></li>
+                    <li><a href="#blog" class="mobile-nav-link"><i class="fas fa-newspaper"></i> Blog</a></li>
+                    <li><a href="#gallery" class="mobile-nav-link"><i class="fas fa-images"></i> Galerija</a></li>
+                    <li><a href="#contact" class="mobile-nav-link"><i class="fas fa-envelope"></i> Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- HERO SEKCIJA - GORNJI DIO (sa ID="home") -->
+        <header id="home" class="hero">
+            <div class="hero-content">
+                <h1>Ilvana Skenderovic</h1>
+                <p class="subtitle">UX/UI dizajner & Frontend developer</p>
+                <p class="hero-text">
+                    Gradim moderne, kreativne i responsive web stranice.
+                    Kreiram digitalna iskustva koja inspirišu i rješavaju stvarne probleme.
+                    Specijalizovana za moderne web tehnologije i korisnički-centrični dizajn.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Saznaj više</a>
+                    <a href="#contact" class="btn btn-secondary">Kontaktiraj me</a>
+                    <!-- DOWNLOAD CV BUTTON -->
+                    <a href="cv-ilvana-skenderovic.pdf" download class="download-cv">
+                        <span>Preuzmi CV</span>
+                        <span class="download-icon"><i class="fas fa-download"></i></span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-sidebar">
+                <div class="profile-image">
+                    <img src="images/moja-slika.jpg" alt="Ilvana Skenderovic">
+                </div>
+                <div class="contact-info">
+                    <h3>Kontakt informacije</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i> 
+                        <a href="tel:+387644318787">+387 64 431 87 87</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i> 
+                        <a href="mailto:ilvanaskenderovic28@gmail.com">ilvanaskenderovic28@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i> 
+                        <a href="https://www.google.com/maps/place/Sarajevo" target="_blank" class="location-link">
+                            Sarajevo, Bosna i Hercegovina
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- PRVA KOLONA - VJEŠTINE I O MENI -->
+        <div class="two-column-section">
+            <!-- LIJEVA KOLONA - VJEŠTINE (sa ID="skills") -->
+            <section id="skills" class="section-block skills-section">
+                <h2>Vještine</h2>
+                <div class="skills-list">
+                    <h3>Tehničke vještine</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Granice Design</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Web Design</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML / CSS</span>
+                            <span class="skill-percent">98%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 98%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 class="table-title">Jezici</h3>
+                <table class="skills-table">
+                    <tr>
+                        <th>Engleski</th>
+                        <th>Njemački</th>
+                        <th>Bosanski</th>
+                    </tr>
+                    <tr>
+                        <td>95%</td>
+                        <td>75%</td>
+                        <td>100%</td>
+                    </tr>
+                </table>
+                
+                <div class="soft-skills">
+                    <h4>Dodatne vještine:</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">UI/UX dizajn</span>
+                        <span class="skill-tag">Responsive design</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+                
+                <!-- GALERIJA HOBIJA (sa ID="gallery") -->
+                <div id="gallery" class="hobbies-gallery">
+                    <h3>Moji hobiji</h3>
+                    <p class="hobbies-description">Osim programiranja, uživam u raznim aktivnostima koje me opuštaju i inspirišu.</p>
+                    
+                    <div class="hobbies-grid">
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/citanje.jpeg" alt="Čitanje">
+                            </div>
+                            <h4>Čitanje</h4>
+                        </div>
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/slusanjemuzike.jpeg" alt="Slusanje muzike">
+                            </div>
+                            <h4>Slusanje muzike</h4>
+                        </div>
+                        
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/jahanje.jpeg" alt="Jahanje">
+                            </div>
+                            <h4>Jahanje</h4>
+                        </div>
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/plivanje.jpeg" alt="Plivanje">
+                            </div>
+                            <h4>Plivanje</h4>
+                        </div>
+                        
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/odbojka.jpeg" alt="Odbojka">
+                            </div>
+                            <h4>Odbojka</h4>
+                        </div>
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/tenis.jpeg" alt="Tenis">
+                            </div>
+                            <h4>Tenis</h4>
+                        </div>
+                        
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/crtanje.jpeg" alt="Crtanje">
+                            </div>
+                            <h4>Crtanje</h4>
+                        </div>
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/trcanje.jpeg" alt="Trčanje">
+                            </div>
+                            <h4>Trčanje</h4>
+                        </div>
+                        
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/planinarenje.jpeg" alt="Planinarenje">
+                            </div>
+                            <h4>Planinarenje</h4>
+                        </div>
+                        <div class="hobby-item">
+                            <div class="hobby-image">
+                                <img src="images/streljaštvo.jpeg" alt="Streljaštvo">
+                            </div>
+                            <h4>Streljaštvo</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- DESNA KOLONA - O MENI -->
+            <section id="about" class="section-block about-section">
+                <div class="section-header">
+                    <h2>O meni</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Kao strastveni UX/UI dizajner i frontend developer, specijalizirana sam za kreiranje digitalnih iskustava koja ne samo da izgledaju sjajno već i rešavaju stvarne probleme. Moj pristup kombinira estetiku sa funkcionalnošću, fokusirajući se na pristupačnost, performance i intuitivno korisničko iskustvo.
+                        </p>
+                        
+                        <!-- INTERESOVANJE 1: PROGRAMIRANJE -->
+                        <div class="interest-row">
+                            <div class="interest-text">
+                                <h4><i class="fas fa-code"></i> Programiranje</h4>
+                                <p>Moderne web tehnologije i responsivni dizajn. Bavim se HTML, CSS, JavaScript i modernim framework-ovima za kreiranje dinamičnih i responzivnih web aplikacija.</p>
+                            </div>
+                            <div class="interest-image">
+                                <div class="image-placeholder">
+                                    <img src="images/programiranjee.jpeg" alt="Programiranje">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- INTERESOVANJE 2: WEB DIZAJN -->
+                        <div class="interest-row">
+                            <div class="interest-text">
+                                <h4><i class="fas fa-paint-brush"></i> Web Dizajn</h4>
+                                <p>Kreiranje estetski privlačnih i funkcionalnih interfejsa. Specijalizovana za UI/UX dizajn sa fokusom na korisničko iskustvo i vizuelnu hijerarhiju.</p>
+                            </div>
+                            <div class="interest-image">
+                                <div class="image-placeholder">
+                                    <img src="images/webdesignn.jpeg" alt="Web Dizajn">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- INTERESOVANJE 3: HUMANITARNI RAD -->
+                        <div class="interest-row">
+                            <div class="interest-text">
+                                <h4><i class="fas fa-hands-helping"></i> Humanitarni rad</h4>
+                                <p>Saradnja sa humanitarnim organizacijama za pozitivne društvene promjene. Moj cilj je da kroz tehnologiju pomognem organizacijama da efikasnije ostvare svoje misije.</p>
+                            </div>
+                            <div class="interest-image">
+                                <div class="image-placeholder">
+                                    <img src="images/humanitarnirad.jpeg" alt="Humanitarni rad">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p>
+                            Interesuju me moderne web tehnologije, responsivni dizajn i inovativna IT rješenja. Osim tehničkih vještina, posebno me inspiriraju projekti koji imaju pozitivan društveni uticaj. Moj cilj je saradnja sa humanitarnim organizacijama kroz razvoj digitalnih platformi koje će im pomoći da efikasnije ostvare svoje misije.
+                        </p>
+                        <p>Moje emocije su izvor vizija koje me inspirišu da pružim podršku i pomoć onima kojima je ona najpotrebnija.</p>
+                        <p>
+                            Vjerujem da tehnologija treba da bude alat za pozitivne promjene, i nastojim da svaki moj projektat doprinese ne samo klijentima već i široj zajednici.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PROJEKTI  (sa ID="projects") -->
+        <section id="projects" class="section-block full-width project-abc-section">
+            <h2>Projekti</h2>
+            <div class="project-abc-grid">
+                
+                <!-- PROJEKT 1 -->
+                <div class="project-abc-card">
+                    <div class="project-abc-letter">1</div>
+                    <h3>HTML/CSS stranica</h3>
+                    <a href="projekat.html" 
+                       target="_blank"
+                       class="btn btn-secondary mt-2">
+                        <i class="fas fa-external-link-alt"></i> Pogledaj projektat
+                    </a>
+                </div>
+                
+                <!-- PROJEKT 2 -->
+                <div class="project-abc-card">
+                    <div class="project-abc-letter">2</div>
+                    <h3>Canva Poster</h3>
+                    <a href="JUST. DO(nate) IT.png" 
+                       target="_blank"
+                       class="btn btn-secondary mt-2">
+                        <i class="fas fa-image"></i> Pogledaj poster
+                    </a>
+                </div>
+                
+                <!-- PROJEKT 3 -->
+                <div class="project-abc-card">
+                    <div class="project-abc-letter">3</div>
+                    <h3>Canva Prezentacija</h3>
+                    
+                    <a href="STRAWBERRYY.mp4" 
+                       target="_blank"
+                       class="btn btn-secondary mt-2">
+                        <i class="fas fa-video"></i> Pogledaj prezentaciju
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG/NOVOSTI (sa ID="blog") -->
+        <section id="blog" class="section-block full-width blog-section">
+            <h2>Blog / Novosti</h2>
+            <p class="section-description">Članci sa aktuelnim temama.</p>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-number">1</div>
+                    <h3>Budućnost Web Developmenta</h3>
+                    <p class="blog-date"><i class="far fa-calendar"></i> 15. Decembar 2025</p>
+                    <p class="blog-excerpt">Web development se stalno razvija i postaje sve važniji u današnjem digitalnom svijetu. U budućnosti će web stranice i aplikacije biti još brže, funkcionalnije i prilagođenije korisnicima. Veliki naglasak stavlja se na korisničko iskustvo i jednostavan dizajn. Sve češće se koriste moderni alati i frameworki koji olakšavaju rad developerima. Mobilni uređaji imaju veliku ulogu, zbog čega se web stranice najčešće prvo prilagođavaju telefonima. Umjetna inteligencija polako ulazi u web razvoj i pomaže u automatizaciji određenih procesa. Sigurnost podataka postaje sve važnija zbog povećanog broja online korisnika. Također, web development nudi mnogo mogućnosti za učenje i napredovanje. Ovo područje je vrlo dinamično i stalno donosi nove izazove. Zbog toga web development ima svijetlu i perspektivnu budućnost. </p>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-number">2</div>
+                    <h3>Umjetna inteligencija u IT industriji</h3>
+                    <p class="blog-date"><i class="far fa-calendar"></i> 10. Decembar 2025</p>
+                    <p class="blog-excerpt">Umjetna inteligencija postaje sve važniji dio IT industrije. Koristi se u raznim oblastima kao što su prepoznavanje govora, obrada podataka i automatizacija zadataka. Mnoge kompanije koriste umjetnu inteligenciju kako bi poboljšale svoje proizvode i usluge. AI pomaže u analizi velikih količina podataka i donošenju bržih odluka. Sve češće se primjenjuje u web i mobilnim aplikacijama. Iako donosi brojne prednosti, umjetna inteligencija nosi i određene izazove, poput zaštite privatnosti. Zbog toga je važno razvijati ovu tehnologiju na odgovoran način. Studenti IT smjerova imaju sve više prilika da uče o umjetnoj inteligenciji. Ova oblast se brzo razvija i nudi mnogo mogućnosti za budućnost. Umjetna inteligencija će imati veliki uticaj na dalji razvoj IT industrije. </p>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-number">3</div>
+                    <h3>Responsive Design Best Practices</h3>
+                    <p class="blog-date"><i class="far fa-calendar"></i> 5. Decembar 2025</p>
+                    <p class="blog-excerpt">Responsive design je važan dio modernog web developmenta jer omogućava da se web stranice pravilno prikazuju na svim uređajima. Jedna od osnovnih praksi je korištenje mobile-first pristupa, gdje se dizajn prvo prilagođava mobilnim telefonima. Fleksibilni layouti, poput CSS Flexboxa i Grid sistema, olakšavaju prilagođavanje različitim veličinama ekrana. Također je važno koristiti relativne jedinice mjere kao što su procenti i rem umjesto fiksnih vrijednosti. Slike i multimedijalni sadržaj trebaju biti responzivni kako ne bi narušili izgled stranice. Media queries se koriste za prilagođavanje dizajna različitim rezolucijama. Jednostavna i čitljiva navigacija poboljšava korisničko iskustvo na manjim ekranima. Brzina učitavanja stranice je također važan faktor kod responzivnog dizajna.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEARCH BAR  -->
+        <section class="section-block full-width search-section">
+            <h2>Pretraži portfolio</h2>
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" placeholder="Unesite ključnu riječ za pretragu..." class="search-input">
+                    <button class="search-btn"><i class="fas fa-search"></i> Pretraži</button>
+                </div>
+                <p class="search-hint">Pretražite moje projekte po kategorijama ili ključnim riječima.</p>
+            </div>
+        </section>
+
+        <!-- KONTAKT STRANICA (sa ID="contact") -->
+        <section id="contact" class="section-block full-width contact-section">
+            <h2>Kontaktirajte me</h2>
+            <p class="section-description">Ukoliko imate pitanja,pošajite mi poruku!</p>
+            
+            <div class="contact-container">
+                <!-- Kontakt informacije -->
+                <div class="contact-info-sidebar">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-address-card"></i> Kontakt informacije</h3>
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <h4>Telefon</h4>
+                                    <a href="tel:+387644318787">+387 64 431 87 87</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <h4>Email</h4>
+                                    <a href="mailto:ilvanaskenderovic28@gmail.com">ilvanaskenderovic28@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <h4>Lokacija</h4>
+                                    <a href="https://www.google.com/maps/place/Sarajevo" target="_blank" class="location-link">
+                                        Sarajevo, Bosna i Hercegovina
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <h4>Radno vrijeme</h4>
+                                    <p>Pon - Pet: 9:00 - 17:00</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links-contact">
+                            <h4>Pratite me na:</h4>
+                            <div class="social-icons-contact">
+                               
+                                <a href="https://www.github.com/ilvanaa" class="social-contact-icon" aria-label="GitHub" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.instagram.com/ilvana.skenderovic" class="social-contact-icon" aria-label="Instagram" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://www.facebook.com/Ilvana Skenderović" class="social-contact-icon" aria-label="Facebook" target="_blank">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Kontakt forma -->
+                <div class="contact-form-container">
+                    <form action="#" method="post" id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ime i prezime *</label>
+                            <input type="text" id="name" name="name" required 
+                                   pattern="[A-Za-zČĆŽŠĐčćžšđ\s]{3,50}"
+                                   title="Unesite ime i prezime (3-50 karaktera)"
+                                   placeholder="Unesite vaše ime i prezime">
+                            <div class="form-hint">Min. 3 karaktera, samo slova</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email adresa *</label>
+                            <input type="email" id="email" name="email" required
+                                   pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                   title="Unesite validnu email adresu"
+                                   placeholder="Unesite vašu email adresu">
+                            <div class="form-hint">Format: primjer@domena.com</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Naslov poruke</label>
+                            <input type="text" id="subject" name="subject" placeholder="Naslov vaše poruke">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Poruka *</label>
+                            <textarea id="message" name="message" required
+                                      minlength="10" maxlength="500"
+                                      title="Poruka mora imati 10-500 karaktera"
+                                      placeholder="Napišite vašu poruku ovdje..."></textarea>
+                            <div class="char-count">0/500 karaktera</div>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Pošalji poruku
+                            </button>
+                            <div class="form-message">
+                                <i class="fas fa-check-circle"></i> Hvala na poruci! 
+                            </div>
+                            <p class="form-note">* Obavezna polja</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div> 
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Copyright i osnovne informacije -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 Ilvana Skenderović. Sva prava zadržana.</p>
+                <p>Portfolio projektat - IT specijalizacija</p>
+            </div>
+            
+            <!-- Društvene mreže -->
+            <div class="footer-social">
+                <a href="https://www.facebook.com/Ilvana Skenderović" class="social-icon" aria-label="Facebook" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/ilvana.skenderovic" class="social-icon" aria-label="Instagram" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+               
+                <a href="https://www.github.com/ilvanaa" class="social-icon" aria-label="GitHub" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Politika privatnosti</a>
+                <a href="#" class="footer-link">Uslovi korištenja</a>
+                <a href="#contact" class="footer-link">Kontakt</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</body>
+</html>
